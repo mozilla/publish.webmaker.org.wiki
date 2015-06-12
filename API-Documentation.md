@@ -25,4 +25,4 @@ The API represented 3 resources: `Users`, `Projects`, and `Files`, where:
 
 * #### [`Projects`](https://github.com/mozilla/publish.webmaker.org/wiki/Projects-Resource)
 
-* #### [`Files`]()
+* #### [`Files`](https://github.com/mozilla/publish.webmaker.org/wiki/Files-Resource)
