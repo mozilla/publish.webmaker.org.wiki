@@ -15,8 +15,12 @@
     e.g. `/users/1` returns the single `User` object, whose `id` is `1`
 
 ## Resources:
-The API represented 3 resources: `Users`, `Projects`, and `Files`, where `Projects` belong to `Users` and `Files` belong to `Projects`.
+The API represented 3 resources: `Users`, `Projects`, and `Files`, where:
 
+* `Projects` belong to `Users`, and
+* `Files` belong to `Projects`.
+
+### Resource Details
 * #### [`Users`](https://github.com/mozilla/publish.webmaker.org/wiki/Users-Resource)
 
 * #### [`Projects`](https://github.com/mozilla/publish.webmaker.org/wiki/Projects-Resource)
