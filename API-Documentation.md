@@ -17,7 +17,7 @@
 ## Resources:
 The API represented 3 resources: `Users`, `Projects`, and `Files`, where `Projects` belong to `Users` and `Files` belong to `Projects`.
 
-* #### [`Users`]()
+* #### [`Users`](https://github.com/mozilla/publish.webmaker.org/wiki/Users-Resource)
 
 * #### [`Projects`]()
 
